@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=Visual Code
+Comment=Visual Code
+Exec=$HOME/code/bin/code
+Icon=$HOME/code/resources/app/resources/linux/code.png
+Terminal=false
+Type=Application
+Categories=Development;IDE;"
