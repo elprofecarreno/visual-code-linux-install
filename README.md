@@ -58,6 +58,17 @@ Si el comando `code` no funciona inmediatamente, abre una terminal nueva o recar
 source ~/.bashrc
 ```
 
+## Desinstalar
+
+Para revertir la instalacion ejecuta:
+
+```bash
+chmod +x uninstall.sh
+./uninstall.sh
+```
+
+El script elimina `~/code`, borra el lanzador `~/.local/share/applications/code.desktop` y limpia la linea agregada al `PATH` dentro de `~/.bashrc`.
+
 ## Capturas
 
 Menu de aplicaciones:
@@ -73,15 +84,4 @@ Pantalla inicial de VS Code:
 - El script reemplaza por completo el contenido de `~/code` en cada ejecucion.
 - La URL de descarga esta fija dentro del script, asi que instala esa version especifica de VS Code.
 - Esta pensado para arquitecturas Linux x64.
-- No hace una desinstalacion automatica.
-
-## Desinstalacion manual
-
-Si quieres revertir la instalacion, elimina los archivos creados manualmente:
-
-```bash
-rm -rf ~/code
-rm -f ~/.local/share/applications/code.desktop
-```
-
-Si agregaste la linea de `PATH` en `~/.bashrc`, tambien puedes borrarla manualmente.
+- Incluye un script de desinstalacion para revertir los cambios principales.
